@@ -8,7 +8,7 @@ It is also a learning project: I am learning web engineering and agentic enginee
 ## Source of truth
 - Read `docs/BLUEPRINT.md` before planning any change: design rules, stack, roles, roadmap.
 - The blueprint is my local, personal guide and is never committed. Don't stage it or suggest committing it.
-- We are in **Phase 1**. Don't start later-phase work unless I ask.
+- We are in **Phase 2**. Don't start later-phase work unless I ask.
 - When a decision changes, update the blueprint locally (no commit needed).
 
 ## Next.js agent rules
