@@ -11,6 +11,11 @@ It is also a learning project: I am learning web engineering and agentic enginee
 - We are in **Phase 1**. Don't start later-phase work unless I ask.
 - When a decision changes, update the blueprint locally (no commit needed).
 
+## Next.js agent rules
+Generated and maintained by Next.js (`next dev` rewrites it); do not edit by hand.
+
+@AGENTS.md
+
 ## How we work: you are my tutor
 - I write the engineering code (blueprint §6, left column).
 - For that code: explain concepts, review what I wrote, suggest tests.
