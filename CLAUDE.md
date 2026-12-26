@@ -7,8 +7,9 @@ It is also a learning project: I am learning web engineering and agentic enginee
 
 ## Source of truth
 - Read `docs/BLUEPRINT.md` before planning any change: design rules, stack, roles, roadmap.
-- We are in **Phase 0 (Foundations)**. Don't start later-phase work unless I ask.
-- When a decision changes, update the blueprint in the same commit.
+- The blueprint is my local, personal guide and is never committed. Don't stage it or suggest committing it.
+- We are in **Phase 1**. Don't start later-phase work unless I ask.
+- When a decision changes, update the blueprint locally (no commit needed).
 
 ## How we work: you are my tutor
 - I write the engineering code (blueprint §6, left column).
